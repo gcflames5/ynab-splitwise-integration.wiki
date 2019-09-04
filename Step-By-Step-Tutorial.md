@@ -30,6 +30,8 @@ ynab:
 ```
 Replace <consumer_key> and <consumer_secret> with the two values you obtained from Splitwise. Replace <personal_access_token> with the token you obtained from YNAB.
 
+Ensure that budget_name matches the name of your budget in YNAB and account_name matches the name of the YNAB account that Splitwise transactions will be added to. The budget and account must already exist.
+
 ## Step 7: Running the Application For the First Time
 Run the application with the following command:
 ```
